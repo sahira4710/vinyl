@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asahi Aesthetic Records — Japanese Cassette & Vinyl</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <meta name="description" content="Toko kaset & vinyl Japanese aesthetic milik Asahi. Nuansa kuning-oren muda dengan slider, keranjang, checkout, ulasan, dan backsound jejepangan.">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo">日</span>
+        <div class="brand-text">
+          <h1>Asahi Aesthetic Records</h1>
+          <small class="tagline">ジャパニーズ・シティポップ — Osaka</small>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#slider">Beranda</a>
+        <a href="#produk">Produk</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="#checkout">Checkout</a>
+        <button id="audioToggle" class="btn ghost" aria-label="Toggle Backsound">♫ Backsound</button>
+        <button id="cartButton" class="btn cart-btn" aria-label="Buka Keranjang">
+          🛒 <span id="cartCount">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="slider" class="slider">
+    <div class="slides">
+      <div class="slide">
+        <img src="assets/svg/slide1.svg" alt="Koleksi Japanese Aesthetic — Asahi"/>
+        <div class="caption glass">
+          <h2>Koleksi Japanese Aesthetic</h2>
+          <p>Warna kuning–oren lembut, vibes retro-modern khas Osaka.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/svg/slide2.svg" alt="Edisi Terbatas & Reissue"/>
+        <div class="caption glass">
+          <h2>Limited Press & Reissue</h2>
+          <p>Pilihan rilisan City Pop, Enka, hingga Neo City Pop.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="assets/svg/slide3.svg" alt="Belanja mudah dan cepat"/>
+        <div class="caption glass">
+          <h2>Belanja Mudah & Cepat</h2>
+          <p>Keranjang simpel, checkout kilat, dukungan pelanggan ramah.</p>
+        </div>
+      </div>
+    </div>
+    <button class="control prev" aria-label="Sebelumnya">‹</button>
+    <button class="control next" aria-label="Berikutnya">›</button>
+    <div class="dots" aria-label="Slider pagination"></div>
+  </section>
+
+  <main class="container">
+    <section id="produk" class="produk">
+      <header class="section-head">
+        <h2>Produk Pilihan</h2>
+        <div class="filters">
+          <button class="chip active" data-filter="all">Semua</button>
+          <button class="chip" data-filter="Kaset">Kaset</button>
+          <button class="chip" data-filter="Vinyl">Vinyl</button>
+        </div>
+      </header>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="checkout" class="checkout">
+      <h2>Checkout</h2>
+      <form id="checkoutForm" class="form glass">
+        <div class="two-col">
+          <label>Nama Lengkap
+            <input type="text" name="name" placeholder="Nama kamu" required/>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="email@contoh.com" required/>
+          </label>
+        </div>
+        <label>Alamat Pengiriman (Osaka)
+          <input type="text" name="address" placeholder="1-2-3 Naniwa-ku, Osaka" required/>
+        </label>
+        <div class="two-col">
+          <label>Kota
+            <input type="text" name="city" value="Osaka" required/>
+          </label>
+          <label>Kode Pos
+            <input type="text" name="zip" placeholder="550-0011" required/>
+          </label>
+        </div>
+        <label>Metode Pembayaran
+          <select name="payment" required>
+            <option value="">Pilih metode</option>
+            <option>Kartu Kredit</option>
+            <option>Transfer Bank</option>
+            <option>E-Wallet</option>
+            <option>COD</option>
+          </select>
+        </label>
+        <button type="submit" class="btn primary">Bayar Sekarang</button>
+      </form>
+      <p class="tiny-note">Alamat toko: 3-6-5 Asahi Dori, Naniwa-ku, Osaka, Japan • Telepon: (+81) 06-5555-2025</p>
+    </section>
+
+    <section id="ulasan" class="ulasan">
+      <h2>Ulasan Pelanggan</h2>
+      <div id="reviewsList" class="reviews"></div>
+      <form id="reviewForm" class="form review-form glass" aria-label="Form Ulasan">
+        <div class="two-col">
+          <label>Nama
+            <input type="text" name="reviewer" placeholder="Nama kamu" required/>
+          </label>
+          <label>Rating
+            <select name="rating" required>
+              <option value="5">★★★★★</option>
+              <option value="4">★★★★☆</option>
+              <option value="3">★★★☆☆</option>
+              <option value="2">★★☆☆☆</option>
+              <option value="1">★☆☆☆☆</option>
+            </select>
+          </label>
+        </div>
+        <label>Ulasan
+          <textarea name="comment" rows="3" placeholder="Ceritain pengalaman belanjamu..." required></textarea>
+        </label>
+        <button class="btn">Kirim Ulasan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Asahi Aesthetic Records — Osaka, Japan.</p>
+    </div>
+  </footer>
+
+  <div class="cart-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-panel glass" id="cartPanel" aria-label="Keranjang Belanja" aria-hidden="true">
+    <header class="cart-header">
+      <h3>Keranjang</h3>
+      <button id="closeCart" class="icon-btn" aria-label="Tutup">✕</button>
+    </header>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <div class="row"><span>Subtotal</span><span id="cartSubtotal">Rp0</span></div>
+      <div class="row small"><span>Ongkir (est.)</span><span id="cartShipping">Rp30.000</span></div>
+      <div class="row total"><span>Total</span><span id="cartTotal">Rp30.000</span></div>
+      <button id="goCheckout" class="btn primary">Lanjut ke Checkout</button>
+      <button id="clearCart" class="btn ghost">Kosongkan Keranjang</button>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

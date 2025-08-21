@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="760" height="360" x="20" y="120" rx="24" fill="#fff1cc" stroke="#d97706" stroke-width="6"/>
+  <rect width="680" height="200" x="60" y="200" rx="18" fill="#ffe4a6" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="250" cy="300" r="36" fill="#fff" stroke="#d97706" stroke-width="4"/>
+  <circle cx="550" cy="300" r="36" fill="#fff" stroke="#d97706" stroke-width="4"/>
+  <text x="50%" y="80" text-anchor="middle" font-size="40" font-family="Arial" fill="#d97706">Cassette</text>
+</svg>

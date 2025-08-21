@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd28a"/>
+      <stop offset="100%" stop-color="#fff1cc"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="rgba(217,119,6,.25)"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" rx="24" fill="url(#g)"/>
+  <rect width="100%" height="100%" rx="24" fill="url(#dots)" opacity=".35"/>
+  <g fill="none" stroke="#d97706" stroke-width="6" opacity=".35">
+    <circle cx="300.0" cy="252.0" r="60"/>
+    <rect x="660.0" y="84.0" width="160" height="100" rx="12"/>
+    <path d="M20 400 H 1180"/>
+  </g>
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="48" fill="#d97706">Easy Checkout — Osaka</text>
+</svg>
